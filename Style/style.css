@@ -8,17 +8,22 @@ h1{
 nav ul{
     list-style-type: none;
     margin: 0;
-    padding: 0;
+     padding: 15px 30px;
     display: flex;
-     justify-content: space-between;
+    justify-content: space-between;
     flex-wrap: nowrap;
-    width: 100%;
+    width: 90%;
+    align-items: center;
 }
-nav ul li img{
+nav ul  img{
     width: 30px;
     height: 30px;
     margin-right: 10px;
+    size: large;
     
+}
+nav ul li{
+     margin-left: 20px;
 }
 
 nav ul li a{
@@ -26,11 +31,8 @@ nav ul li a{
     text-decoration: none;
     display: flex;
     align-items: center;
-    padding: 10px 15px;
     transition: background-color 0.3s ease;
     font-weight: bold;
-    
-
 }
 
 nav ul li a:hover{
@@ -55,4 +57,38 @@ nav ul  button.search-btn{
 }
 .search-btn:hover{
     background-color: #0056b3;
+}
+#home {
+  
+    height: 100vh;
+   background-image: url('/Images/home\ bg.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+}   
+
+#home p{
+    color: white;
+    font-size: 1.2em;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+#home img{
+    width: 100px;
+    height: 100px;
+    padding-left: 30px ;
+    padding-top: 50px;
+    size: large;
+}
+#home .video-background {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  z-index: -1; /* Puts video behind your text */
+  object-fit: cover; /* Prevents video stretching */
 }
