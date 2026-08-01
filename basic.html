@@ -1,158 +1,259 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Music Center BD</title>
-    <link rel="stylesheet" href="./Style/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Music Center BD | The World of Melody</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@500;600;700;800&family=Hind+Siliguri:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./Style/style.css">
 </head>
 <body>
-    <header>
 
-        <h1>Music <span style="color: darkgreen;">Center </span> <span style="color: rgb(228, 6, 6);">BD</span></h1>
-     <nav>
-        <ul>
-           <img src="./Images/logo1.png" alt="Logo">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#music">Music</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#contact">Contact</a></li>
-          
-            <input type="text" placeholder="Search Songs...">
-           <button type="submit" class="search-btn">Search</button>
-       </ul>
-       
-     </nav>
+<input type="checkbox" id="nav-toggle" class="nav-toggle">
 
-    </header>
-    <main>
-        <section id ="home">
-             <img src="./Images/logo.png" alt="logo">
-            <p>সুরের ভুবনে আপনাকে স্বাগতম! 'Music Center BD' নিয়ে এসেছে আপনার পছন্দের সব গানের এক বিশাল সংগ্রহ...</p>    
-            <video width="100%" style="max-width: 600px; height="auto" autoplay muted loop playsinline" controls poster="thumbnail.jpg">
-        <source src="./video/page video.mp4" type="video/mp4">
-                 </video>
-                </div>
-            </section>
-            <section id="about">
-                <h2>About Us</h2>
-                <p>Music Center BD হল বাংলাদেশের একটি অনলাইন মিউজিক প্ল্যাটফর্ম যা ব্যবহারকারীদের জন্য বিভিন্ন ধরনের গান, অ্যালবাম এবং শিল্পীদের তথ্য সরবরাহ করে। আমাদের লক্ষ্য হল সঙ্গীতপ্রেমীদের জন্য একটি সহজ এবং আনন্দদায়ক অভিজ্ঞতা তৈরি করা।</p>
-            </section>
-            <section id="music">
-                <div>
-                    <div class="up-comming-music">
-                    <h3>Up Coming Music</h3>
-                    <ul>
-                        <li>
-                            <img src="./Images/song9.jpg" alt="Song 9">
-                            Song Title 9 - Release Date: 2024-07-01</li>
-                        <li>
-                            <img src="./Images/song10.jpg" alt="Song 10">
-                            Song Title 10 - Release Date: 2024-07-15</li>
-                        <li>
-                            <img src="./Images/song11.jpg" alt="Song 11">
-                            Song Title 11 - Release Date: 2024-08-01</li>
-                    </ul>
-                </div>
-                    <div class="music-item">
-                        <img src="./Images/song1.jpg" alt="Song 1">
-                        <h3>Song Title 1</h3>
-                        <audio controls>
-                            <source src="./audio/song1.mp3" type="audio/mpeg">
-                          
-                        </audio>
-                        <a href="./audio/song1.mp3" download>Download</a>
-                    </div>
-                    <div class="music-item">
-                        <img src="./Images/song2.jpg" alt="Song 2">
-                        <h3>Song Title 2</h3>
-                        <audio controls>
-                            <source src="./audio/song2.mp3" type="audio/mpeg">
-                            Your browser does not support the audio element.
-                        </audio>
-                        <a href="./audio/song2.mp3" download>Download</a>
-                    </div>
-                    <div class="music-item">
-                        <img src="./Images/song3.jpg" alt="Song 3">
-                        <h3>Song Title 3</h3>
-                        <audio controls>
-                            <source src="./audio/song3.mp3" type="audio/mpeg">
-                            Your browser does not support the audio element.
-                        </audio>
-                        <a href="./audio/song3.mp3" download>Download</a>
-                    </div>
-                </div>
-                <div class="music-item">
-                    <img src="./Images/song4.jpg" alt="Song 4">
-                    <h3>Song Title 4</h3>
-                    <audio controls>
-                        <source src="./audio/song4.mp3" type="audio/mpeg">
-                        Your browser does not support the audio element.
-                    </audio>
-                    <a href="./audio/song4.mp3" download>Download</a>
-                </div>
-                <div class="music-item">
-                    <img src="./Images/song5.jpg" alt="Song 5">
-                    <h3>Song Title 5</h3>
-                    <audio controls>
-                        <source src="./audio/song5.mp3" type="audio/mpeg">
-                        Your browser does not support the audio element.
-                    </audio>
-                    <a href="./audio/song5.mp3" download>Download</a>
-                </div>
-                <div class="music-item">
-                    <img src="./Images/song6.jpg" alt="Song 6">
-                    <h3>Song Title 6</h3>
-                    <audio controls>
-                        <source src="./audio/song6.mp3" type="audio/mpeg">
-                        Your browser does not support the audio element.
-                    </audio>
-                    <a href="./audio/song6.mp3" download>Download</a>
+<header>
+  <div class="header-inner">
+    <a href="#home" class="logo">
+      <span class="logo-disc" aria-hidden="true"></span>
+      <span class="logo-text">Music <em>Center</em> BD</span>
+    </a>
 
-                </div>
-                <div class="music-item">
-                    <img src="./Images/song7.jpg" alt="Song 7">
-                    <h3>Song Title 7</h3>
-                    <audio controls>
-                        <source src="./audio/song7.mp3" type="audio/mpeg">
-                        Your browser does not support the audio element.
-                    </audio>
-                    <a href="./audio/song7.mp3" download>Download</a>
-                </div>
-                <div class="music-item">
-                    <img src="./Images/song8.jpg" alt="Song 8">
-                    <h3>Song Title 8</h3>
-                    <audio controls>
-                        <source src="./audio/song8.mp3" type="audio/mpeg">
-                        Your browser does not support the audio element.
-                    </audio>
-                    <a href="./audio/song8.mp3" download>Download</a>
-                </div>
-               
-            </section>
-            <section id="services">
-                <h2>Our Services</h2>
-                <ul>
-                    <li><a href="#streaming">Music Streaming</a></li>
-                    <li><a href="#download">Download Songs</a></li>
-                    <li><a href="#artist">Artist Information</a></li>
-                    <li><a href="#playlist">Playlist Creation</a></li>
-                </ul>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#music">Music</a></li>
+        <li><a href="#upcoming">Upcoming</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
 
-    </main>
-    <footer>
-        <p>&copy; 2024 Music Center BD. All rights reserved.</p>
-    
-        <div>
-            <p>Follow us on social media:</p>
-            <ul>
-                <li><a href="https://facebook.com/musiccenterbd">Facebook</a></li>
-                <li><a href="https://twitter.com/musiccenterbd">Twitter</a></li>
-                <li><a href="https://instagram.com/musiccenterbd">Instagram</a></li>
-            </ul>
+    <form action="#" class="search-container" role="search">
+      <input type="text" name="search" placeholder="Search for songs or artists...">
+      <button type="submit" class="search-btn" aria-label="Search">Search</button>
+    </form>
+
+    <label for="nav-toggle" class="nav-toggle-btn" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </label>
+  </div>
+</header>
+
+<main>
+
+
+  <section id="home" class="hero">
+    <div class="hero-vinyl" aria-hidden="true">
+      <div class="vinyl-disc">
+        <div class="vinyl-label"></div>
+      </div>
+      <div class="tonearm"></div>
+    </div>
+
+    <div class="hero-content">
+      <p class="eyebrow">Bangladesh's Largest Bengali Song Collection</p>
+      <h1>Welcome to<br>The World of <span>Melody</span></h1>
+      <p class="hero-sub">From folk to modern — all your favorite songs in one place. Stream or download, completely free.</p>
+      <div class="hero-actions">
+        <a href="#music" class="btn btn-primary">▶ Listen Now</a>
+        <a href="#upcoming" class="btn btn-ghost">Explore New Songs</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>500+</strong><span>Songs</span></div>
+        <div><strong>80+</strong><span>Artists</span></div>
+        <div><strong>12</strong><span>Categories</span></div>
+      </div>
+    </div>
+
+    <div class="scroll-cue" aria-hidden="true">Scroll Down</div>
+  </section>
+
+
+  <section id="about">
+    <p class="section-eyebrow">Why Music Center BD</p>
+    <h2>About Us</h2>
+    <p class="section-lead">We have created a platform where listeners and artists are bound by the same melody.</p>
+
+    <div class="box-container">
+      <article class="feature-box">
+        <span class="feature-icon">♪</span>
+        <h3>Massive Collection</h3>
+        <p>Thousands of Bengali songs — folk, modern, band, and film music, all organized in one place.</p>
+      </article>
+      <article class="feature-box">
+        <span class="feature-icon">◈</span>
+        <h3>High-Quality Streaming</h3>
+        <p>Uninterrupted listening experience without buffering, on any device, anywhere.</p>
+      </article>
+      <article class="feature-box">
+        <span class="feature-icon">⬇</span>
+        <h3>Free Download</h3>
+        <p>Save your favorite songs for offline listening, with no hidden costs.</p>
+      </article>
+      <article class="feature-box">
+        <span class="feature-icon">✦</span>
+        <h3>Platform for New Artists</h3>
+        <p>A stage for emerging artists, where new voices can easily be discovered.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="upcoming">
+    <p class="section-eyebrow">Releasing Soon</p>
+    <h2>Upcoming Songs</h2>
+
+    <div class="upcoming-track">
+      <article class="upcoming-card">
+        <div class="cover cover-9" aria-hidden="true">♪</div>
+        <div class="upcoming-info">
+          <span class="release-tag">2024-07-01</span>
+          <h3>Song Title 9</h3>
+          <div class="tape-progress"><span></span></div>
         </div>
-    </footer>
+      </article>
+      <article class="upcoming-card">
+        <div class="cover cover-10" aria-hidden="true">♪</div>
+        <div class="upcoming-info">
+          <span class="release-tag">2024-07-15</span>
+          <h3>Song Title 10</h3>
+          <div class="tape-progress"><span></span></div>
+        </div>
+      </article>
+      <article class="upcoming-card">
+        <div class="cover cover-11" aria-hidden="true">♪</div>
+        <div class="upcoming-info">
+          <span class="release-tag">2024-08-01</span>
+          <h3>Song Title 11</h3>
+          <div class="tape-progress"><span></span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="music">
+    <p class="section-eyebrow">Collection</p>
+    <h2>Popular Songs</h2>
+
+    <div class="music-grid">
+
+      <article class="music-item">
+        <span class="track-no">01</span>
+        <div class="cover cover-1" aria-hidden="true">♪</div>
+        <h3>Song Title 1</h3>
+        <audio controls src="./audio/song1.mp3"></audio>
+        <a href="./audio/song1.mp3" download class="dl-link">Download</a>
+      </article>
+
+      <article class="music-item">
+        <span class="track-no">02</span>
+        <div class="cover cover-2" aria-hidden="true">♪</div>
+        <h3>Song Title 2</h3>
+        <audio controls src="./audio/song2.mp3"></audio>
+        <a href="./audio/song2.mp3" download class="dl-link">Download</a>
+      </article>
+
+      <article class="music-item">
+        <span class="track-no">03</span>
+        <div class="cover cover-3" aria-hidden="true">♪</div>
+        <h3>Song Title 3</h3>
+        <audio controls src="./audio/song3.mp3"></audio>
+        <a href="./audio/song3.mp3" download class="dl-link">Download</a>
+      </article>
+
+      <article class="music-item">
+        <span class="track-no">04</span>
+        <div class="cover cover-4" aria-hidden="true">♪</div>
+        <h3>Song Title 4</h3>
+        <audio controls src="./audio/song4.mp3"></audio>
+        <a href="./audio/song4.mp3" download class="dl-link">Download</a>
+      </article>
+
+      <article class="music-item">
+        <span class="track-no">05</span>
+        <div class="cover cover-5" aria-hidden="true">♪</div>
+        <h3>Song Title 5</h3>
+        <audio controls src="./audio/song5.mp3"></audio>
+        <a href="./audio/song5.mp3" download class="dl-link">Download</a>
+      </article>
+
+      <article class="music-item">
+        <span class="track-no">06</span>
+        <div class="cover cover-6" aria-hidden="true">♪</div>
+        <h3>Song Title 6</h3>
+        <audio controls src="./audio/song6.mp3"></audio>
+        <a href="./audio/song6.mp3" download class="dl-link">Download</a>
+      </article>
+
+      <article class="music-item">
+        <span class="track-no">07</span>
+        <div class="cover cover-7" aria-hidden="true">♪</div>
+        <h3>Song Title 7</h3>
+        <audio controls src="./audio/song7.mp3"></audio>
+        <a href="./audio/song7.mp3" download class="dl-link">Download</a>
+      </article>
+
+      <article class="music-item">
+        <span class="track-no">08</span>
+        <div class="cover cover-8" aria-hidden="true">♪</div>
+        <h3>Song Title 8</h3>
+        <audio controls src="./audio/song8.mp3"></audio>
+        <a href="./audio/song8.mp3" download class="dl-link">Download</a>
+      </article>
+
+    </div>
+  </section>
+
+  
+  <section id="services">
+    <p class="section-eyebrow">What We Do</p>
+    <h2>Our Services</h2>
+
+    <div class="services-grid">
+      <a href="#music" class="service-card">
+        <span class="feature-icon">▶</span>
+        <h3>Music Streaming</h3>
+        <p>Listen to any song directly, without downloading.</p>
+      </a>
+      <a href="#music" class="service-card">
+        <span class="feature-icon">⬇</span>
+        <h3>Song Download</h3>
+        <p>Keep your favorite songs on your device, forever.</p>
+      </a>
+      <a href="#about" class="service-card">
+        <span class="feature-icon">☺</span>
+        <h3>Artist Information</h3>
+        <p>Biographies and works of your favorite artists on one page.</p>
+      </a>
+      <a href="#music" class="service-card">
+        <span class="feature-icon">☰</span>
+        <h3>Create Playlists</h3>
+        <p>Organize your own personalized list of songs.</p>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer id="contact">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="logo-disc small" aria-hidden="true"></span>
+      <span class="logo-text">Music <em>Center</em> BD</span>
+    </div>
+    <p class="footer-tag">Where the melody never stops.</p>
+
+    <ul class="social-links">
+      <li><a href="https://facebook.com/musiccenterbd">Facebook</a></li>
+      <li><a href="https://twitter.com/musiccenterbd">Twitter</a></li>
+      <li><a href="https://instagram.com/musiccenterbd">Instagram</a></li>
+    </ul>
+
+    <p class="copyright">&copy; 2024 Music Center BD. All rights reserved.</p>
+  </div>
+</footer>
 
 </body>
 </html>
